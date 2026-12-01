@@ -18,7 +18,7 @@ Desenvolvo serviços backend rápidos e confiáveis, ferramentas e aplicações 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | **[go-content-go](https://github.com/Luw17/go-content-go)** | CMS single-binary ultrarrápido em Go e SQLite, pensado para deploy zero-setup com suporte híbrido (Monólito & Headless). | `Go` `SQLite` |
-| **[Enitime](https://github.com/Luw17/Enitime-api)** · [Admin](https://github.com/Luw17/Enitime-admin) | Plataforma web full-stack combinando uma API backend em Go com um painel administrativo em TypeScript. | `Go` `TypeScript` |
+| **[Enitime](https://github.com/Luw17/Enitime-api)** · [Admin](https://github.com/Luw17/Enitime-admin) | Plataforma web full-stack combinando uma API backend em Go/PostgreSQL com um painel administrativo em Next.js e TypeScript. | `Go` `PostgreSQL` `Next.js` |
 | **[sg_apotheosis_bc_compat](https://github.com/Luw17/sg_apotheosis_bc_compat)** | Datapack para Minecraft 1.21.1 (NeoForge) que integra compatibilidade entre Silent Gear, Apotheosis e Better Combat. | `NeoForge` `JSON` |
 
 </details>
@@ -30,7 +30,7 @@ Desenvolvo serviços backend rápidos e confiáveis, ferramentas e aplicações 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[go-content-go](https://github.com/Luw17/go-content-go)** | Ultra-fast, single-binary CMS designed for zero-setup deployments with hybrid Monolith & Headless support. | `Go` `SQLite` |
-| **[Enitime](https://github.com/Luw17/Enitime-api)** · [Admin](https://github.com/Luw17/Enitime-admin) | Full-stack web platform combining a Go backend API with a TypeScript admin dashboard. | `Go` `TypeScript` |
+| **[Enitime](https://github.com/Luw17/Enitime-api)** · [Admin](https://github.com/Luw17/Enitime-admin) | Full-stack web platform combining a Go/PostgreSQL backend API with a Next.js & TypeScript admin dashboard. | `Go` `PostgreSQL` `Next.js` |
 | **[sg_apotheosis_bc_compat](https://github.com/Luw17/sg_apotheosis_bc_compat)** | Minecraft 1.21.1 NeoForge datapack adding compatibility between Silent Gear, Apotheosis, and Better Combat. | `NeoForge` `JSON` |
 
 ---
@@ -38,7 +38,7 @@ Desenvolvo serviços backend rápidos e confiáveis, ferramentas e aplicações 
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,sqlite,docker,linux,git,githubactions,wordpress" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,nestjs,postgres,mysql,sqlite,redis,docker,nginx,linux,git,react,nextjs,tailwind,wordpress&perline=9" alt="Tech Stack" />
 </p>
 
 ---
