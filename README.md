@@ -38,11 +38,7 @@ Desenvolvo serviços backend rápidos e confiáveis, ferramentas e aplicações 
 ### Stack
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,sqlite,docker,linux,git,githubactions,wordpress&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,sqlite,docker,linux,git,githubactions,wordpress&theme=light" />
-    <img src="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,sqlite,docker,linux,git,githubactions,wordpress" alt="Tech Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=go,ts,php,rust,nodejs,sqlite,docker,linux,git,githubactions,wordpress" alt="Tech Stack" />
 </p>
 
 ---
